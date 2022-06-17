@@ -1,1 +1,1 @@
-This wiki is not unused.
+This wiki is unused.
